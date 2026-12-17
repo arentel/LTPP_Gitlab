@@ -45,7 +45,7 @@ public class Whale extends Actor
         }
         
         if(foundCrab()){
-            eatWorm();
+            eatCrab();
         }
         
         if(foundLang()){
