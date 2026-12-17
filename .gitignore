@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Java / Greenfoot (se generan al compilar)
+*.class
+
+# Haskell (se generan al compilar)
+*.hi
+*.o
+
+# Instaladores y librerías descargadas
+*.jar
+*.zip
