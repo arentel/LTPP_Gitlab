@@ -1,0 +1,16 @@
+#BlueJ class context
+#Thu Dec 17 13:46:52 CET 2026
+comment0.target=Whale
+comment0.text=\n Write a description of class Whale here.\n \n @author (your name) \n @version (a version number or a date)\n
+comment1.target=Whale()
+comment10.target=void eatLang()
+comment11.target=int getWhaleCount()
+comment2.target=void act()
+comment3.target=boolean foundWorm()
+comment4.target=boolean foundSWorm()
+comment5.target=boolean foundCrab()
+comment6.target=boolean foundLang()
+comment7.target=void eatWorm()
+comment8.target=void eatSWorm()
+comment9.target=void eatCrab()
+numComments=12

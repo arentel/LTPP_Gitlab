@@ -1,0 +1,10 @@
+#BlueJ class context
+#Thu Dec 17 13:17:03 CET 2026
+comment0.target=Crab
+comment1.target=void act()
+comment2.target=boolean foundWorm()
+comment3.target=boolean foundSWorm()
+comment4.target=void eatWorm()
+comment5.target=void eatSWorm()
+comment6.target=int getCrabCount()
+numComments=7

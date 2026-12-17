@@ -1,0 +1,8 @@
+#BlueJ class context
+#Thu Dec 17 13:16:20 CET 2026
+comment0.target=SpecialWorm
+comment0.text=\n Write a description of class SpecialWorm here.\n \n @author (your name) \n @version (a version number or a date)\n
+comment1.target=SpecialWorm()
+comment1.text=\n Act - do whatever the SpecialWorm wants to do. This method is called whenever\n the 'Act' or 'Run' button gets pressed in the environment.\n
+comment2.target=void act()
+numComments=3

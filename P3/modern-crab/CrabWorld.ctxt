@@ -1,0 +1,14 @@
+#BlueJ class context
+#Thu Dec 17 13:48:06 CET 2026
+comment0.target=CrabWorld
+comment0.text=\n Write a description of class CrabWorld here.\n \n @author (your name) \n @version (a version number or a date)\n
+comment1.target=CrabWorld()
+comment2.target=void act()
+comment3.target=int getNumWorms()
+comment4.target=int getNumSWorms()
+comment5.target=int totalWorms()
+comment6.target=void randomWorms()
+comment7.target=void randomSWorms()
+comment8.target=int aleaPosX()
+comment9.target=int aleaPosY()
+numComments=10

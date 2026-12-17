@@ -1,0 +1,13 @@
+#BlueJ class context
+#Thu Dec 17 13:17:03 CET 2026
+comment0.target=Langosta
+comment0.text=\n Write a description of class Langosta here.\n \n @author (your name) \n @version (a version number or a date)\n
+comment1.target=void act()
+comment2.target=boolean foundWorm()
+comment3.target=boolean foundSWorm()
+comment4.target=boolean foundCrab()
+comment5.target=void eatWorm()
+comment6.target=void eatSWorm()
+comment7.target=void eatCrab()
+comment8.target=int getLangostaCount()
+numComments=9
